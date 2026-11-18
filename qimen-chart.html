@@ -989,7 +989,9 @@ gtag('config', 'G-VKV3FP5CRB');</script>
   </div>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>const APP_VERSION = '2026.11.18 v1';
+<script>const APP_VERSION = '2026.11.18 v2';
+function fitHeaderCells(){document.querySelectorAll('.h-table td.hv').forEach(td=>{td.style.fontSize='';td.style.letterSpacing='';if(!td.clientWidth||td.scrollWidth<=td.clientWidth)return;let fs=12;while(td.scrollWidth>td.clientWidth&&fs>8){fs-=0.5;td.style.fontSize=fs+'px';}if(td.scrollWidth>td.clientWidth)td.style.letterSpacing='-1px';});}
+(function(){const t=document.querySelector('.h-table');if(!t)return;let q=0;const run=()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;fitHeaderCells();});};new MutationObserver(run).observe(t,{childList:true,characterData:true,subtree:true});if(window.ResizeObserver)new ResizeObserver(run).observe(t);window.addEventListener('resize',run);run();})();
 const almanacPad2 = n => String(n).padStart(2,'0');
 const almanacIsoOf = d => `${d.getFullYear()}-${almanacPad2(d.getMonth()+1)}-${almanacPad2(d.getDate())}`;
 const almanacSameDate = (a,b) => a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
@@ -5060,7 +5062,7 @@ _currentCastChart = chart;
 if (chart) {
 document.getElementById('hb-xun').textContent = chart.xun.replace('旬', '');
 document.getElementById('hb-dutyStem').textContent = chart.dutyStem;
-document.getElementById('hb-voidBranches').textContent = chart.voidBranches.join('、');
+document.getElementById('hb-voidBranches').textContent = chart.voidBranches.join('');
 [1,2,3,4,6,7,8,9].forEach(g => {
 const kongEl = document.getElementById('void-' + g);
 if (kongEl) kongEl.innerHTML = '';
