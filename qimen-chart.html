@@ -989,7 +989,7 @@ gtag('config', 'G-VKV3FP5CRB');</script>
   </div>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>const APP_VERSION = '2026.11.18 v2';
+<script>const APP_VERSION = '2026.11.29 v1';
 function fitHeaderCells(){document.querySelectorAll('.h-table td.hv').forEach(td=>{td.style.fontSize='';td.style.letterSpacing='';if(!td.clientWidth||td.scrollWidth<=td.clientWidth)return;let fs=12;while(td.scrollWidth>td.clientWidth&&fs>8){fs-=0.5;td.style.fontSize=fs+'px';}if(td.scrollWidth>td.clientWidth)td.style.letterSpacing='-1px';});}
 (function(){const t=document.querySelector('.h-table');if(!t)return;let q=0;const run=()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;fitHeaderCells();});};new MutationObserver(run).observe(t,{childList:true,characterData:true,subtree:true});if(window.ResizeObserver)new ResizeObserver(run).observe(t);window.addEventListener('resize',run);run();})();
 const almanacPad2 = n => String(n).padStart(2,'0');
@@ -4486,7 +4486,7 @@ const YANG_JU_TABLE = {
 "處暑":{"dun":"陰遁","shang":1,"zhong":4,"xia":7},"白露":{"dun":"陰遁","shang":9,"zhong":3,"xia":6},
 "秋分":{"dun":"陰遁","shang":7,"zhong":1,"xia":4},"寒露":{"dun":"陰遁","shang":6,"zhong":9,"xia":3},
 "霜降":{"dun":"陰遁","shang":5,"zhong":8,"xia":2},"立冬":{"dun":"陰遁","shang":6,"zhong":9,"xia":3},
-"小雪":{"dun":"陰遁","shang":5,"zhong":8,"xia":1},"大雪":{"dun":"陰遁","shang":4,"zhong":7,"xia":1}
+"小雪":{"dun":"陰遁","shang":5,"zhong":8,"xia":2},"大雪":{"dun":"陰遁","shang":4,"zhong":7,"xia":1}
 };
 const YANG_ANCHOR = new Date(Date.UTC(1899,11,22)); 
 const YANG_ANCHOR_INDEX = 0; 
